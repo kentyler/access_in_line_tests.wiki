@@ -1,0 +1,9 @@
+To write a test add 2 lines inside any function or sub.
+
+The first line starts with '>>>   that is the sign to the parser that the line is a test.
+This markup is followed by the test function itself
+
+The second line gives the expected results (usually one or more booleans)
+
+  '>>>TST_field_list_exists("tbl_event_register","event_register_id,form_name,event_name,control_name")
+  'true,true,true,true
