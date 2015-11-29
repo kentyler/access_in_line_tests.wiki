@@ -1,0 +1,1 @@
+The test form is named "frm_tests" and contains a button to run the tests and a text area to print out the results.
