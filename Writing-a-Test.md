@@ -6,4 +6,5 @@ This markup is followed by the test function itself
 The second line gives the expected results (usually one or more booleans)
 
 >'>>>TST_field_list_exists("tbl_event_register","event_register_id,form_name,event_name,control_name")
+
 >'true,true,true,true
